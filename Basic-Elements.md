@@ -3,7 +3,7 @@
 While buttons may seem like the simple starting point for a UI library, they are actually quite rich in functionality. 
 
 ```html
-<mdl-button mdl-options='{}' disabled=''>
+<mdl-button mdl-options='{}' disabled.bind=''>
    Contents
 </mdl-button>
 ```
@@ -18,7 +18,7 @@ The contents of the button can be either text (entered directly) or an icon (usi
 
 **mdl-options**
 <table>
-  <tr><th>key</th><th>Value type</th><th>Result</th></tr>
+  <tr><th>Key</th><th>Value type</th><th>Result</th></tr>
   <tr><td><code>fab</code></td><td>bool</td><td><code>mdl-button--fab</code></td></tr>
   <tr><td><code>fabMini</code></td><td>bool</td><td><code>mdl-button--fab mdl-button--mini-fab</code></td></tr>
   <tr><td><code>raised</code></td><td>bool</td><td><code>mdl-button--raised</code></td></tr>
@@ -41,8 +41,8 @@ The contents of the button can be either text (entered directly) or an icon (usi
 <!-- Accent-colored raised button with ripple -->
 <mdl-button mdl-options="{raised:true, accent:true, ripple:true}">Button</mdl-button>
 
-<!-- Colored icon button -->
-<mdl-button mdl-options="{colored:true, icon:true}">
+<!-- Colored icon button, can be disabled in script -->
+<mdl-button mdl-options="{colored:true, icon:true}" disabled.bind="moodButtonDisabled">
    <mdl-icon>mood</mdl-icon>
 </mdl-button>
 ```
@@ -87,7 +87,7 @@ To disable a menu item, set its `disabled` attribute. This can be bound to a var
 On the `mdl-menu` element, only one option is allowed. It is not required.
 
 <table>
-  <tr><th>key</th><th>Value type</th><th>Result</th></tr>
+  <tr><th>Key</th><th>Value type</th><th>Result</th></tr>
   <tr><td><code>id</code></td><td>string</td><td>See below</td></tr>
 </table>
 
@@ -96,7 +96,7 @@ If you set the `id` key in the `mdl-options` object, it will be used to create a
 On the `mdl-menu-items` element, you may optionally specify these keys:
 
 <table>
-  <tr><th>key</th><th>Value type</th><th>Result</th></tr>
+  <tr><th>Key</th><th>Value type</th><th>Result</th></tr>
   <tr><td><code>ripple</code></td><td>bool</td><td><code>mdl-js-ripple-effect</code></td></tr>
   <tr><td><code>position</code></td><td>string</td><td>See below</td></tr>
 </table>
@@ -105,12 +105,57 @@ The `position` key must be set to one of these values: `top-left`, `top-right`, 
 
 ## Progress bar
 
-. . . 
+The progress bar element takes no options, but has two bindable properties: `progress` and `buffer`. If you do not specify a value for either of these properties, the progress bar will be _indeterminate_.
+
+```html
+<!-- Progress bar with indeterminate progress -->
+<mdl-progress></mdl-progress>
+
+<!-- Progress bar with progress set in JS -->
+<mdl-progress progress.bind="myProgress"></mdl-progress>
+```
 
 ## Spinner
 
-. . . 
+The spinner element takes one option and has one bound property.
+
+<table>
+  <tr><th>Key</th><th>Value type</th><th>Result</th></tr>
+  <tr><td><code>singleColor</code></td><td>bool</td><td><code>mdl-spinner--single-color</code></td></tr>
+</table>
+
+You can also bind to `active`. This takes a boolean value which, when truthy (or omitted), sets the `is-active` class on the spinner. Setting it to false will hide the spinner. (You might prefer to use `show.bind`, which is more idiomatic Aurelia.)
+
+```html
+<!-- Spinner component -->
+<mdl-spinner></mdl-spinner>
+
+<!-- Single color, disabled -->
+<mdl-spinner mdl-options="{singleColor:1}" active.bind="false"></mdl-spinner>
+```
 
 ## Range slider
- 
-. . .
+
+This custom element creates an HTML `<input type="range">` element. 
+
+First, an example. This slider contains all of the available options, which are explained below.
+
+```html
+<mdl-slider 
+  min.bind="0" max.bind="sliderMax" step.bind="2" tabIndex.bind="10"
+  value.two-way="sliderValue"></mdl-slider>
+```
+
+**Bindable properties**
+There are five bindable properties available on a slider element:
+
+<table>
+  <tr><th>Attribute</th><th>Binding type</th></tr>
+  <tr><td><code>min</code></td><td>one-way</td></tr>
+  <tr><td><code>max</code></td><td>one-way</td></tr>
+  <tr><td><code>step</code></td><td>one-way</td></tr>
+  <tr><td><code>tabindex</code></td><td>one-way</td></tr>
+  <tr><td><code>value</code></td><td>two-way</td></tr>
+</table>
+
+
