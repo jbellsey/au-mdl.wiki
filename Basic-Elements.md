@@ -1,3 +1,23 @@
 ## Button
 
-test
+. . . 
+
+## Icon
+
+. . .
+
+## Menu
+
+. . .
+
+## Progress bar
+
+. . . 
+
+## Spinner
+
+. . . 
+
+## Range slider
+ 
+. . .
