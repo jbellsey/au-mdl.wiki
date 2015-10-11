@@ -41,15 +41,67 @@ The contents of the button can be either text (entered directly) or an icon (usi
 <!-- Accent-colored raised button with ripple -->
 <mdl-button mdl-options="{raised:true, accent:true, ripple:true}">Button</mdl-button>
 
+<!-- Colored icon button -->
+<mdl-button mdl-options="{colored:true, icon:true}">
+   <mdl-icon>mood</mdl-icon>
+</mdl-button>
 ```
 
 ## Icon
 
-. . .
+This custom element is a trivial pass-through to the MDL code. It has no options and no bindable properties.
+
+A full list of icons is provided [here](https://www.google.com/design/icons/).
+
+```html
+<mdl-icon>add</mdl-icon>
+
+<!-- Equivalent MDL code -->
+<i class="material-icons">add</i>
+```
+
 
 ## Menu
 
-. . .
+A menu is a combination element, made up of one button and one list of menu items.
+
+Here is an example:
+
+```html
+<mdl-menu>
+    <mdl-button mdl-options='{raised:true, accent:true, ripple:true, icon:true}'>
+        <mdl-icon>more_vert</mdl-icon>
+    </mdl-button>
+    <mdl-menu-items mdl-options='{position:"bottom-left"}'>
+        <li repeat.for="oneMenuItem of menuItems">${oneMenuItem}</li>
+    </mdl-menu-items>
+</mdl-menu>
+```
+
+Inside an `mdl-menu` element you must have exactly one `mdl-button` and one `mdl-menu-items` element.
+
+To disable a menu item, set its `disabled` attribute. This can be bound to a variable in your view model.
+
+**mdl-options**
+
+On the `mdl-menu` element, only one option is allowed. It is not required.
+
+<table>
+  <tr><th>key</th><th>Value type</th><th>Result</th></tr>
+  <tr><td><code>id</code></td><td>string</td><td>See below</td></tr>
+</table>
+
+If you set the `id` key in the `mdl-options` object, it will be used to create a matching `for` attribute on the `ul`. The ID you specify will be prefixed with 'mdl-menu-'. If you omit this attribute, a unique ID will be generated for you.
+
+On the `mdl-menu-items` element, you may optionally specify these keys:
+
+<table>
+  <tr><th>key</th><th>Value type</th><th>Result</th></tr>
+  <tr><td><code>ripple</code></td><td>bool</td><td><code>mdl-js-ripple-effect</code></td></tr>
+  <tr><td><code>position</code></td><td>string</td><td>See below</td></tr>
+</table>
+
+The `position` key must be set to one of these values: `top-left`, `top-right`, `bottom-left`, `bottom-right`. The default is `bottom-left`.
 
 ## Progress bar
 
