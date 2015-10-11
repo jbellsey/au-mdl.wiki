@@ -23,7 +23,7 @@ class MyViewModel {
 
 Note that this will install an `attached()` handler, in which the essential JavaScript is installed. If your class already implements that handler, it will not be overwritten; it will instead be decorated with the MDL support code, which will run after your code.
 
-No other code changes are necessary. Use the MDL library as documented, and be happy. Be sure to use the decorator on every view that contains MDL code. 
+No other code changes are necessary. Use the MDL library as documented, and be happy. Be sure to use the decorator on every view that contains MDL code. (You may wish to use Aurelia's `globalResources()` call, so that you don't have to call `import` in every view-model.)
 
 The rest of this documentation is to support the second method of using MDL code. 
 
