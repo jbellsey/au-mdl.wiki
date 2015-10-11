@@ -11,18 +11,18 @@
 * [Range slider](https://github.com/jbellsey/au-mdl/wiki/Basic-Elements#range-slider)
 
 ### Layout
-* [Main](#)
-* [Navigation](#)
-* [Spacer](#)
-* [Header](#)
-* [Tab bar](#)
-* [Content](#)
-* [Drawer](#)
-* [Title](#)
-* [(Samples)](#)
+* Main
+* Navigation
+* Spacer
+* Header
+* Tab bar
+* Content
+* Drawer
+* Title
+* Samples
 
 ### Footer
-* [Main](#)
-* [Top](#)
-* [Left / Middle / Right](#)
+* Main
+* Top
+* Left / Middle / Right
 
