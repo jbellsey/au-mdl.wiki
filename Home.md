@@ -21,9 +21,23 @@ class MyViewModel {
 }
 ```
 
-Note that this will install an `attached()` handler, in which the essential JavaScript is installed. If your class already implements that handler, it will not be overwritten; it will instead be decorated with the MDL support code, which will run after your code.
+Your view can use MDL code as documented on [getmdl.io](http://getmdl.io). No modifications are needed here.
+```html
+<template>
+  <button class="mdl-button mdl-js-button mdl-button--icon mdl-js-ripple-effect" id="more-button">
+    <i class="material-icons">more_vert</i>
+  </button>
+  <ul class="mdl-menu mdl-js-menu mdl-menu--bottom-right mdl-js-ripple-effect" for="more-button">
+    <li class="mdl-menu__item">Case</li>
+    <li class="mdl-menu__item">Molly</li>
+    <li disabled class="mdl-menu__item">Armitage</li>
+  </ul>
+</template>
+```
 
-No other code changes are necessary. Use the MDL library as documented, and be happy. Be sure to use the decorator on every view that contains MDL code. (You may wish to use Aurelia's `globalResources()` call, so that you don't have to call `import` in every view-model.)
+The `@mdlView` decorator will install an `attached()` handler, in which the essential JavaScript is installed. If your view model already implements that handler, it will not be overwritten; it will instead be decorated with the MDL support code, which will run after your code.
+
+No other code changes are necessary. Use the MDL library as documented, and be happy. Be sure to use the decorator on every view that contains MDL code. (You may wish to call Aurelia's `globalResources()` method, so that you don't have to use `import` in every view-model.)
 
 The rest of this documentation is to support the second method of using MDL code. 
 
@@ -52,3 +66,5 @@ There is typically less typing with the custom elements, but that's neither a pr
 ```HTML
 <mdl-progress progress.bind="loadedPercent" buffer.bind="bufferPercent"></mdl-progress>
 ```
+
+Further documentation on the custom elements is available via links in the sidebar.
