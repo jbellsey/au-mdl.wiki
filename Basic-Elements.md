@@ -80,7 +80,7 @@ Here is an example:
 
 Inside an `mdl-menu` element you must have exactly one `mdl-button` and one `mdl-menu-items` element.
 
-To disable a menu item, set its `disabled` attribute. This can be bound to a variable in your view model.
+[TODO] To disable a menu item, set the `disabled` attribute on its associated `li`. This can be bound to a variable in your view model.
 
 **mdl-options**
 
