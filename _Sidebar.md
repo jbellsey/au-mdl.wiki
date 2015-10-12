@@ -10,8 +10,8 @@
 * [Spinner](https://github.com/jbellsey/au-mdl/wiki/Basic-Elements#spinner)
 * [Range slider](https://github.com/jbellsey/au-mdl/wiki/Basic-Elements#range-slider)
 
-### Layout
-* Main
+### [Layout](https://github.com/jbellsey/au-mdl/wiki/Layout)
+* [Main](https://github.com/jbellsey/au-mdl/wiki/Layout)
 * Navigation
 * Spacer
 * Header
