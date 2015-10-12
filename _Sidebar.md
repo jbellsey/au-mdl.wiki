@@ -11,15 +11,14 @@
 * [Range slider](https://github.com/jbellsey/au-mdl/wiki/Basic-Elements#range-slider)
 
 ### [Layout](https://github.com/jbellsey/au-mdl/wiki/Layout)
-* [Main](https://github.com/jbellsey/au-mdl/wiki/Layout)
-* Navigation
-* Spacer
-* Header
-* Tab bar
-* Content
-* Drawer
-* Title
-* Samples
+* [Intro](https://github.com/jbellsey/au-mdl/wiki/Layout)
+* [Structure](https://github.com/jbellsey/au-mdl/wiki/Layout#structure)
+* [Basic layout options](https://github.com/jbellsey/au-mdl/wiki/Layout#basic-layout-options)
+* [Screen options](https://github.com/jbellsey/au-mdl/wiki/Layout#screen-options)
+* [Header](https://github.com/jbellsey/au-mdl/wiki/Layout#header)
+* [Drawer](https://github.com/jbellsey/au-mdl/wiki/Layout#drawer)
+* [Main contents](https://github.com/jbellsey/au-mdl/wiki/Layout#main-contents)
+* [Samples](https://github.com/jbellsey/au-mdl/wiki/Layout#samples)
 
 ### Footer
 * Main
