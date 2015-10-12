@@ -1,4 +1,3 @@
-## Layout
 
 The layout options are complex. Hold onto your hats.
 
