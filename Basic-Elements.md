@@ -73,14 +73,25 @@ Here is an example:
         <mdl-icon>more_vert</mdl-icon>
     </mdl-button>
     <mdl-menu-items mdl-options='{position:"bottom-left"}'>
-        <li repeat.for="oneMenuItem of menuItems">${oneMenuItem}</li>
+        <mdl-menu-item repeat.for="item of menuItems">${item}</mdl-menu-item>
     </mdl-menu-items>
 </mdl-menu>
 ```
 
 Inside an `mdl-menu` element you must have exactly one `mdl-button` and one `mdl-menu-items` element.
 
-[TODO] To disable a menu item, set the `disabled` attribute on its associated `li`. This can be bound to a variable in your view model.
+To disable a menu item, set the `disabled` attribute on its associated `mdl-menu-item`. This can be bound to a variable in your view model. Note that in this example, `menuItems` is an array of objects, not an array of strings.
+
+```html
+<mdl-menu-item repeat.for="item of menuItems" disabled.bind="item.disabled">${item.text}</mdl-menu-item>
+```
+```javascript
+var menuItems = [
+    {text: 'tessier',    disabled: false},
+    {text: 'ashpool',    disabled: true},
+    {text: 'wintermute', disabled: false}
+];
+```
 
 **mdl-options**
 
