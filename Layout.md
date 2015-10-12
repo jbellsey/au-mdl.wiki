@@ -126,7 +126,7 @@ these sub-elements:
 </mdl-layout-drawer>
 ```
 
-### Main
+### Main contents
 
 The main contents of a layout element are contained in the `mdl-layout-content` element.
 
