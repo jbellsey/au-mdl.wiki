@@ -6,7 +6,7 @@ This page, like most of the docs for this plugin, does not substitute for the
 documentation of [MDL](http://getmdl.io/componenets/index.html) itself. 
 Please consult that page for more information.
 
-### Main structure ###
+### Structure ###
 
 All (?) layouts are structured similarly:
 
